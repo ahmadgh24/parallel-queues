@@ -1,4 +1,4 @@
-# HW1 — Concurrent Queues & Connection Pool
+# Concurrent Queues & Connection Pool
 
 C++ implementations and tests for:
 
