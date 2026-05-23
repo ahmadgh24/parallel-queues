@@ -1,0 +1,10 @@
+bin/
+*.o
+*.out
+*.dSYM/
+*.pdf
+test_bq
+test_bq1p1c
+test_uq1p1c
+test_cp
+.DS_Store
